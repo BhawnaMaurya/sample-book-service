@@ -1,0 +1,161 @@
+{
+  "feature": "current-story.md",
+  "run_id": "31493208647",
+  "status": "halted",
+  "completed_phases": [
+    "context",
+    "prompt_steps",
+    "coding",
+    "code_review",
+    "unit_testing"
+  ],
+  "total_tokens": {
+    "input": 1736961,
+    "output": 32766,
+    "cache_read": 1513882,
+    "cache_write": 80935,
+    "reasoning": 11446
+  },
+  "phase_token_log": [
+    {
+      "phase": "context",
+      "model": "gpt-5-mini",
+      "phase_tokens": 116305,
+      "cumulative_tokens": 116305,
+      "input_tokens": 113382,
+      "output_tokens": 2923,
+      "cached_tokens": 75648,
+      "cache_write_tokens": 0,
+      "est_credits": 1.71707,
+      "est_usd": 0.0171707,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "skill",
+        "create"
+      ]
+    },
+    {
+      "phase": "prompt_steps",
+      "model": "gpt-5-mini",
+      "phase_tokens": 106028,
+      "cumulative_tokens": 222333,
+      "input_tokens": 101240,
+      "output_tokens": 4788,
+      "cached_tokens": 78976,
+      "cache_write_tokens": 0,
+      "est_credits": 1.71164,
+      "est_usd": 0.0171164,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "bash",
+        "create"
+      ]
+    },
+    {
+      "phase": "coding",
+      "model": "gpt-5-mini",
+      "phase_tokens": 722523,
+      "cumulative_tokens": 944856,
+      "input_tokens": 717239,
+      "output_tokens": 5284,
+      "cached_tokens": 664960,
+      "cache_write_tokens": 0,
+      "est_credits": 4.026174999999999,
+      "est_usd": 0.04026175,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "glob",
+        "view",
+        "grep",
+        "edit",
+        "bash"
+      ]
+    },
+    {
+      "phase": "code_review",
+      "model": "claude-haiku-4.5",
+      "phase_tokens": 115753,
+      "cumulative_tokens": 1060609,
+      "input_tokens": 113301,
+      "output_tokens": 2452,
+      "cached_tokens": 83584,
+      "cache_write_tokens": 0,
+      "est_credits": 5.03354,
+      "est_usd": 0.0503354,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "bash",
+        "view",
+        "create"
+      ]
+    },
+    {
+      "phase": "unit_testing",
+      "model": "gpt-5-mini",
+      "phase_tokens": 369661,
+      "cumulative_tokens": 1430270,
+      "input_tokens": 363464,
+      "output_tokens": 6197,
+      "cached_tokens": 323463,
+      "cache_write_tokens": 39942,
+      "est_credits": 3.0480825,
+      "est_usd": 0.030480825,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "view",
+        "bash",
+        "create"
+      ]
+    },
+    {
+      "phase": "unit_testing",
+      "model": "gpt-5-mini",
+      "phase_tokens": 339457,
+      "cumulative_tokens": 1769727,
+      "input_tokens": 328335,
+      "output_tokens": 11122,
+      "cached_tokens": 287251,
+      "cache_write_tokens": 40993,
+      "est_credits": 3.9696275,
+      "est_usd": 0.039696275,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "view",
+        "bash",
+        "edit",
+        "create"
+      ]
+    }
+  ],
+  "cost_source": {
+    "is_estimate": false,
+    "basis": "GitHub billing API \u2014 consumed AI credits (grossQuantity), read once before and once after the run. 1 credit = $0.01.",
+    "endpoint": "GET /users/{username}/settings/billing/ai_credit/usage",
+    "caveat": "The delta is account-wide: it is accurate only while this account makes no other Copilot requests during the run.",
+    "unavailable_when": "Copilot licence billed via an org/enterprise (user-level endpoint returns no usage), or the token lacks 'Plan' user permission (read)."
+  }
+}
