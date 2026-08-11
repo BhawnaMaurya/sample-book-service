@@ -1,0 +1,47 @@
+{
+  "feature": "current-story.md",
+  "run_id": "31491136731",
+  "status": "needs_input",
+  "completed_phases": [
+    "context"
+  ],
+  "total_tokens": {
+    "input": 412125,
+    "output": 4054,
+    "cache_read": 362679,
+    "cache_write": 49389,
+    "reasoning": 1867
+  },
+  "phase_token_log": [
+    {
+      "phase": "context",
+      "model": "gpt-5-mini",
+      "phase_tokens": 416179,
+      "cumulative_tokens": 416179,
+      "input_tokens": 412125,
+      "output_tokens": 4054,
+      "cached_tokens": 362679,
+      "cache_write_tokens": 49389,
+      "est_credits": 2.9536474999999998,
+      "est_usd": 0.029536475,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "view",
+        "bash",
+        "glob",
+        "create"
+      ]
+    }
+  ],
+  "cost_source": {
+    "is_estimate": false,
+    "basis": "GitHub billing API \u2014 consumed AI credits (grossQuantity), read once before and once after the run. 1 credit = $0.01.",
+    "endpoint": "GET /users/{username}/settings/billing/ai_credit/usage",
+    "caveat": "The delta is account-wide: it is accurate only while this account makes no other Copilot requests during the run.",
+    "unavailable_when": "Copilot licence billed via an org/enterprise (user-level endpoint returns no usage), or the token lacks 'Plan' user permission (read)."
+  }
+}
