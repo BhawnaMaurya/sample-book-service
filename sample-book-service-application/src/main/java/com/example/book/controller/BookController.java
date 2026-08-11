@@ -29,4 +29,15 @@ public class BookController implements BooksApi {
         return bookService.getBook(bookId)
                 .map(ResponseEntity::ok);
     }
+
+    @Override
+    public Mono<ResponseEntity<BookResponse>> getBookByAuthor(String author) {
+        log.info("Request received getBookByAuthor author:{}", author);
+        return bookService.getBookByAuthor(author)
+                .map(ResponseEntity::ok)
+                .switchIfEmpty(Mono.just(ResponseEntity.notFound().build()))
+                .onErrorMap(IllegalArgumentException.class, e -> 
+                    new org.springframework.web.server.ResponseStatusException(
+                        org.springframework.http.HttpStatus.BAD_REQUEST, e.getMessage()));
+    }
 }
