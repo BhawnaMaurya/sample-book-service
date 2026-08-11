@@ -1,0 +1,246 @@
+{
+  "feature": "current-story.md",
+  "run_id": "31495759452",
+  "status": "done",
+  "completed_phases": [
+    "context",
+    "prompt_steps",
+    "coding",
+    "code_review",
+    "unit_testing",
+    "documentation",
+    "raise_pr"
+  ],
+  "total_tokens": {
+    "input": 2603668,
+    "output": 47456,
+    "cache_read": 2241619,
+    "cache_write": 269489,
+    "reasoning": 16744
+  },
+  "phase_token_log": [
+    {
+      "phase": "context",
+      "model": "gpt-5-mini",
+      "phase_tokens": 274976,
+      "cumulative_tokens": 274976,
+      "input_tokens": 272026,
+      "output_tokens": 2950,
+      "cached_tokens": 224218,
+      "cache_write_tokens": 47691,
+      "est_credits": 2.345745,
+      "est_usd": 0.02345745,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "bash",
+        "view",
+        "create"
+      ]
+    },
+    {
+      "phase": "prompt_steps",
+      "model": "gpt-5-mini",
+      "phase_tokens": 822874,
+      "cumulative_tokens": 1097850,
+      "input_tokens": 812524,
+      "output_tokens": 10350,
+      "cached_tokens": 765269,
+      "cache_write_tokens": 47144,
+      "est_credits": 5.1645475,
+      "est_usd": 0.051645475,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "bash",
+        "glob",
+        "view",
+        "create"
+      ]
+    },
+    {
+      "phase": "coding",
+      "model": "gpt-5-mini",
+      "phase_tokens": 452961,
+      "cumulative_tokens": 1550811,
+      "input_tokens": 447883,
+      "output_tokens": 5078,
+      "cached_tokens": 411988,
+      "cache_write_tokens": 35675,
+      "est_credits": 2.942945,
+      "est_usd": 0.02942945,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "view",
+        "bash",
+        "glob",
+        "edit"
+      ]
+    },
+    {
+      "phase": "code_review",
+      "model": "claude-haiku-4.5",
+      "phase_tokens": 114943,
+      "cumulative_tokens": 1665754,
+      "input_tokens": 110763,
+      "output_tokens": 4180,
+      "cached_tokens": 77174,
+      "cache_write_tokens": 33568,
+      "est_credits": 6.22064,
+      "est_usd": 0.0622064,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "bash",
+        "create"
+      ]
+    },
+    {
+      "phase": "coding",
+      "model": "gpt-5-mini",
+      "phase_tokens": 215977,
+      "cumulative_tokens": 1881731,
+      "input_tokens": 213733,
+      "output_tokens": 2244,
+      "cached_tokens": 182656,
+      "cache_write_tokens": 31038,
+      "est_credits": 1.682365,
+      "est_usd": 0.016823650000000002,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "view",
+        "edit",
+        "bash"
+      ]
+    },
+    {
+      "phase": "code_review",
+      "model": "claude-haiku-4.5",
+      "phase_tokens": 78134,
+      "cumulative_tokens": 1959865,
+      "input_tokens": 73004,
+      "output_tokens": 5130,
+      "cached_tokens": 41018,
+      "cache_write_tokens": 31970,
+      "est_credits": 6.17378,
+      "est_usd": 0.0617378,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "create"
+      ]
+    },
+    {
+      "phase": "unit_testing",
+      "model": "gpt-5-mini",
+      "phase_tokens": 386635,
+      "cumulative_tokens": 2346500,
+      "input_tokens": 375545,
+      "output_tokens": 11090,
+      "cached_tokens": 333088,
+      "cache_write_tokens": 42403,
+      "est_credits": 4.112145,
+      "est_usd": 0.04112145,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "create",
+        "bash",
+        "view",
+        "edit"
+      ]
+    },
+    {
+      "phase": "unit_testing",
+      "model": "gpt-5-mini",
+      "phase_tokens": 223286,
+      "cumulative_tokens": 2569786,
+      "input_tokens": 219909,
+      "output_tokens": 3377,
+      "cached_tokens": 160000,
+      "cache_write_tokens": 0,
+      "est_credits": 2.573125,
+      "est_usd": 0.02573125,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "view",
+        "edit",
+        "bash"
+      ]
+    },
+    {
+      "phase": "documentation",
+      "model": "gpt-5-mini",
+      "phase_tokens": 40872,
+      "cumulative_tokens": 2610658,
+      "input_tokens": 39236,
+      "output_tokens": 1636,
+      "cached_tokens": 13312,
+      "cache_write_tokens": 0,
+      "est_credits": 1.0085799999999998,
+      "est_usd": 0.010085799999999999,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "create"
+      ]
+    },
+    {
+      "phase": "raise_pr",
+      "model": "gpt-5-mini",
+      "phase_tokens": 40466,
+      "cumulative_tokens": 2651124,
+      "input_tokens": 39045,
+      "output_tokens": 1421,
+      "cached_tokens": 32896,
+      "cache_write_tokens": 0,
+      "est_credits": 0.520165,
+      "est_usd": 0.0052016499999999995,
+      "included": false,
+      "partial": false,
+      "skills_loaded": [
+        "customize-cloud-agent"
+      ],
+      "tools_invoked": [
+        "create"
+      ]
+    }
+  ],
+  "cost_source": {
+    "is_estimate": false,
+    "basis": "GitHub billing API \u2014 consumed AI credits (grossQuantity), read once before and once after the run. 1 credit = $0.01.",
+    "endpoint": "GET /users/{username}/settings/billing/ai_credit/usage",
+    "caveat": "The delta is account-wide: it is accurate only while this account makes no other Copilot requests during the run.",
+    "unavailable_when": "Copilot licence billed via an org/enterprise (user-level endpoint returns no usage), or the token lacks 'Plan' user permission (read)."
+  }
+}
