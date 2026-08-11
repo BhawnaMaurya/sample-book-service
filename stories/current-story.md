@@ -20,12 +20,23 @@ Coverage: target ≥ 90% line coverage on the changed class (matches the harness
 Timeouts / retries / rate limiting: none in this story — infrastructure owns resilience. Do not add timeout, retry, circuit-breaker, or rate-limit code.
 Author validation: max length 256 characters. Blank or >256 → 400 Bad Request. No character restrictions beyond length (accept any UTF-8).
 API interface method: the getBookByAuthor operation is already declared on the generated BooksApi interface. Implement that interface method in the controller — do NOT add @GetMapping/@RequestMapping in the controller, and do NOT edit the generated *-openapi-code module or any OpenAPI spec (it is owned/generated elsewhere and is out of scope for this story).
+BookResponse schema:do not define a new schema. Reuse the existing
+    `BookResponse` model already present in the sample (fields: bookId, title,
+    author). Return it unchanged — no new fields, no renaming.
+ 
+Catalog base URL:do not introduce a new config key. `CatalogClientImpl`
+    is already wired with the catalog `WebClient` and its base URL; the new
+    method calls `/catalog/books/by-author/{author}` on that same client.
+    No changes to application configuration are in scope.
+Ownership: N/A — demo story, no named owner or reviewer required.
+
 Phase ownership (harness pipeline)
 This story is delivered by a multi-phase harness. Each concern is produced in ITS OWN phase — do not do a later phase's work early:
 
 coding phase writes ONLY production source under src/main/** (controller, service, client). It must NOT write any test file and must NOT touch the OpenAPI spec or the generated module.
 unit_testing phase writes the tests under src/test/** (AC6).
 Coverage (decision #8, AC6) is enforced by an automated gate AFTER tests — it is not something the coding phase produces.
+
 Acceptance criteria
 AC1: GET /books/by-author/{author} exists and returns Mono<ResponseEntity<BookResponse>>.
 AC2: Controller delegates to BookService; no blocking operations.
