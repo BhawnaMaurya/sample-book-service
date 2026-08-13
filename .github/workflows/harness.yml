@@ -5,14 +5,12 @@
 # in harness-engine; skills/instructions are pulled from copilot-toolkit at run.
 # =============================================================================
 name: Harness
-
 on:
   workflow_dispatch:
     inputs:
       feature_id:
         description: "Story / feature id to run"
         required: true
-
 jobs:
   harness:
     uses: mgganeshguptha-source/harness-engine/.github/workflows/harness.yml@v1
